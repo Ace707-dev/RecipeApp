@@ -1,0 +1,442 @@
+[
+  {
+    "moduleId": "module org.jetbrains.kotlin:kotlin-stdlib:2.2.20",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\org.jetbrains.kotlin-kotlin-stdlib-2.2.20-commonMain-Y8sbrw.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.runtime:runtime:1.9.1",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\org.jetbrains.compose.runtime-runtime-1.9.1-commonMain-QgBs-g.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.foundation:foundation:1.9.0",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\org.jetbrains.compose.foundation-foundation-1.9.0-commonMain-HV_jSA.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.material3:material3:1.8.2",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\org.jetbrains.compose.material3-material3-1.8.2-commonMain-7XrLwg.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.ui:ui:1.9.0",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\org.jetbrains.compose.ui-ui-1.9.0-commonMain-JLDhMw.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.components:components-resources:1.9.0",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\org.jetbrains.compose.components-components-resources-1.9.0-blockingMain-Iq3oUw.klib",
+    "sourceSetName": "blockingMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.components:components-resources:1.9.0",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\org.jetbrains.compose.components-components-resources-1.9.0-commonMain-Iq3oUw.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.components:components-ui-tooling-preview:1.9.0",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\org.jetbrains.compose.components-components-ui-tooling-preview-1.9.0-commonMain-YpxcCA.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.androidx.lifecycle:lifecycle-viewmodel-compose:2.9.5",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\org.jetbrains.androidx.lifecycle-lifecycle-viewmodel-compose-2.9.5-commonMain-dmNbXw.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.androidx.lifecycle:lifecycle-runtime-compose:2.9.5",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\org.jetbrains.androidx.lifecycle-lifecycle-runtime-compose-2.9.5-commonMain-7SP_uA.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module de.jensklingenberg.ktorfit:ktorfit-lib:2.6.4",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\de.jensklingenberg.ktorfit-ktorfit-lib-2.6.4-commonMain-NH3zUg.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module io.coil-kt.coil3:coil-compose:3.1.0",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\io.coil-kt.coil3-coil-compose-3.1.0-commonMain-IV27Bg.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.androidx.navigation:navigation-compose:2.9.1",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\org.jetbrains.androidx.navigation-navigation-compose-2.9.1-commonMain-s9eBGQ.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.material:material-icons-extended:1.7.3",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\org.jetbrains.compose.material-material-icons-extended-1.7.3-commonMain-m2wuDA.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module io.ktor:ktor-client-core:3.3.1",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\io.ktor-ktor-client-core-3.3.1-jvmAndPosixMain-N_RAOA.klib",
+    "sourceSetName": "jvmAndPosixMain"
+  },
+  {
+    "moduleId": "module io.ktor:ktor-client-core:3.3.1",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\io.ktor-ktor-client-core-3.3.1-commonMain-N_RAOA.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module io.ktor:ktor-client-content-negotiation:3.3.1",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\io.ktor-ktor-client-content-negotiation-3.3.1-commonMain-SdX13g.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module io.ktor:ktor-serialization-kotlinx-json:3.3.1",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\io.ktor-ktor-serialization-kotlinx-json-3.3.1-commonMain-8g34Ug.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module io.coil-kt.coil3:coil-network-ktor3:3.1.0",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\io.coil-kt.coil3-coil-network-ktor3-3.1.0-commonMain-j-oNUg.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module com.russhwolf:multiplatform-settings-no-arg:1.3.0",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\com.russhwolf-multiplatform-settings-no-arg-1.3.0-commonMain-QEsy7A.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module androidx.compose.runtime:runtime:1.9.3",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\androidx.compose.runtime-runtime-1.9.3-commonMain-_TGNUg.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.animation:animation:1.9.0",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\org.jetbrains.compose.animation-animation-1.9.0-commonMain-pxVCVw.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.annotation-internal:annotation:1.9.0",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\org.jetbrains.compose.annotation-internal-annotation-1.9.0-commonMain-cgDJDA.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.collection-internal:collection:1.9.0",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\org.jetbrains.compose.collection-internal-collection-1.9.0-commonMain-w7Q_Yw.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.foundation:foundation-layout:1.9.0",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\org.jetbrains.compose.foundation-foundation-layout-1.9.0-commonMain-XlpP7A.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.ui:ui-text:1.9.0",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\org.jetbrains.compose.ui-ui-text-1.9.0-commonMain-4A-oeA.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.ui:ui-util:1.9.0",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\org.jetbrains.compose.ui-ui-util-1.9.0-commonMain-JpFb9A.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.kotlinx:atomicfu:0.27.0",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\org.jetbrains.kotlinx-atomicfu-0.27.0-nativeUnixLikeMain-7K06eQ.klib",
+    "sourceSetName": "nativeUnixLikeMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.kotlinx:atomicfu:0.27.0",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\org.jetbrains.kotlinx-atomicfu-0.27.0-nativeMain-7K06eQ.klib",
+    "sourceSetName": "nativeMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.kotlinx:atomicfu:0.27.0",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\org.jetbrains.kotlinx-atomicfu-0.27.0-commonMain-7K06eQ.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.animation:animation-core:1.9.0",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\org.jetbrains.compose.animation-animation-core-1.9.0-commonMain-sWiOAA.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.material:material-ripple:1.8.2",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\org.jetbrains.compose.material-material-ripple-1.8.2-commonMain-eGnbhg.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.ui:ui-backhandler:1.9.0",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\org.jetbrains.compose.ui-ui-backhandler-1.9.0-jbMain-D_B_zg.klib",
+    "sourceSetName": "jbMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.ui:ui-backhandler:1.9.0",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\org.jetbrains.compose.ui-ui-backhandler-1.9.0-commonMain-D_B_zg.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.ui:ui-graphics:1.9.0",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\org.jetbrains.compose.ui-ui-graphics-1.9.0-commonMain-qCvSwA.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.androidx.lifecycle:lifecycle-common:2.9.5",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\org.jetbrains.androidx.lifecycle-lifecycle-common-2.9.5-commonMain-_EOCYQ.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.androidx.lifecycle:lifecycle-runtime:2.9.5",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\org.jetbrains.androidx.lifecycle-lifecycle-runtime-2.9.5-commonMain-WvMiUA.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.androidx.lifecycle:lifecycle-viewmodel:2.9.5",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\org.jetbrains.androidx.lifecycle-lifecycle-viewmodel-2.9.5-commonMain-o5UeXw.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.androidx.lifecycle:lifecycle-viewmodel-savedstate:2.9.5",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\org.jetbrains.androidx.lifecycle-lifecycle-viewmodel-savedstate-2.9.5-commonMain-V32Hfg.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.runtime:runtime-saveable:1.9.1",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\org.jetbrains.compose.runtime-runtime-saveable-1.9.1-commonMain-_Ef7pA.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.ui:ui-geometry:1.9.0",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\org.jetbrains.compose.ui-ui-geometry-1.9.0-commonMain-pBZZJQ.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.ui:ui-unit:1.9.0",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\org.jetbrains.compose.ui-ui-unit-1.9.0-commonMain-6xgUig.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.kotlinx:kotlinx-coroutines-core:1.10.2",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\org.jetbrains.kotlinx-kotlinx-coroutines-core-1.10.2-concurrentMain-wJOvIw.klib",
+    "sourceSetName": "concurrentMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.kotlinx:kotlinx-coroutines-core:1.10.2",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\org.jetbrains.kotlinx-kotlinx-coroutines-core-1.10.2-commonMain-wJOvIw.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module androidx.annotation:annotation:1.9.1",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\androidx.annotation-annotation-1.9.1-commonMain-WmoUwA.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.kotlinx:kotlinx-serialization-core:1.9.0",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\org.jetbrains.kotlinx-kotlinx-serialization-core-1.9.0-commonMain-DVGtaQ.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module androidx.lifecycle:lifecycle-runtime-compose:2.9.4",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\androidx.lifecycle-lifecycle-runtime-compose-2.9.4-commonMain-Jyns3Q.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module de.jensklingenberg.ktorfit:ktorfit-lib-light:2.6.4",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\de.jensklingenberg.ktorfit-ktorfit-lib-light-2.6.4-commonMain-zLRv0w.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module io.coil-kt.coil3:coil:3.1.0",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\io.coil-kt.coil3-coil-3.1.0-commonMain-Y35T0w.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module io.coil-kt.coil3:coil-compose-core:3.1.0",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\io.coil-kt.coil3-coil-compose-core-3.1.0-commonMain-53H-3w.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module androidx.collection:collection:1.5.0",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\androidx.collection-collection-1.5.0-commonMain-j7f1lg.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.androidx.navigation:navigation-common:2.9.1",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\org.jetbrains.androidx.navigation-navigation-common-2.9.1-commonMain-EsiqcQ.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.androidx.navigation:navigation-runtime:2.9.1",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\org.jetbrains.androidx.navigation-navigation-runtime-2.9.1-commonMain-hlAz8Q.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.androidx.savedstate:savedstate:1.3.5",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\org.jetbrains.androidx.savedstate-savedstate-1.3.5-commonMain-Gx5ULw.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.androidx.savedstate:savedstate-compose:1.3.5",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\org.jetbrains.androidx.savedstate-savedstate-compose-1.3.5-commonMain-Fw7d1w.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.material:material-icons-core:1.7.3",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\org.jetbrains.compose.material-material-icons-core-1.7.3-commonMain-OY6u5w.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module io.ktor:ktor-http:3.3.1",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\io.ktor-ktor-http-3.3.1-commonMain-YWU2Ow.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module io.ktor:ktor-http-cio:3.3.1",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\io.ktor-ktor-http-cio-3.3.1-jvmAndPosixMain-yttRag.klib",
+    "sourceSetName": "jvmAndPosixMain"
+  },
+  {
+    "moduleId": "module io.ktor:ktor-http-cio:3.3.1",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\io.ktor-ktor-http-cio-3.3.1-commonMain-yttRag.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module io.ktor:ktor-events:3.3.1",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\io.ktor-ktor-events-3.3.1-commonMain-16qufg.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module io.ktor:ktor-websocket-serialization:3.3.1",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\io.ktor-ktor-websocket-serialization-3.3.1-commonMain-9YPqYQ.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module io.ktor:ktor-sse:3.3.1",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\io.ktor-ktor-sse-3.3.1-commonMain-eod4wg.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module io.ktor:ktor-serialization:3.3.1",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\io.ktor-ktor-serialization-3.3.1-commonMain-v2RVXA.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module io.ktor:ktor-serialization-kotlinx:3.3.1",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\io.ktor-ktor-serialization-kotlinx-3.3.1-commonMain-Xvj3Gw.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.kotlinx:kotlinx-serialization-json:1.9.0",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\org.jetbrains.kotlinx-kotlinx-serialization-json-1.9.0-commonMain-_ulzXg.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.kotlinx:kotlinx-serialization-json-io:1.9.0",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\org.jetbrains.kotlinx-kotlinx-serialization-json-io-1.9.0-commonMain-9iQ-sg.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module io.coil-kt.coil3:coil-core:3.1.0",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\io.coil-kt.coil3-coil-core-3.1.0-nonJsCommonMain-goJ8_w.klib",
+    "sourceSetName": "nonJsCommonMain"
+  },
+  {
+    "moduleId": "module io.coil-kt.coil3:coil-core:3.1.0",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\io.coil-kt.coil3-coil-core-3.1.0-commonMain-goJ8_w.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module io.coil-kt.coil3:coil-network-core:3.1.0",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\io.coil-kt.coil3-coil-network-core-3.1.0-commonMain-UJV6AA.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module com.russhwolf:multiplatform-settings:1.3.0",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\com.russhwolf-multiplatform-settings-1.3.0-commonMain-oQmQdg.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module androidx.compose.runtime:runtime-annotation:1.9.3",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\androidx.compose.runtime-runtime-annotation-1.9.3-commonMain-k_1cjw.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module androidx.lifecycle:lifecycle-common:2.9.4",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\androidx.lifecycle-lifecycle-common-2.9.4-commonMain-2l5nFA.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module androidx.lifecycle:lifecycle-runtime:2.9.4",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\androidx.lifecycle-lifecycle-runtime-2.9.4-commonMain-IrcNlw.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module androidx.lifecycle:lifecycle-viewmodel:2.9.4",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\androidx.lifecycle-lifecycle-viewmodel-2.9.4-commonMain-YZugNA.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module androidx.lifecycle:lifecycle-viewmodel-savedstate:2.9.4",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\androidx.lifecycle-lifecycle-viewmodel-savedstate-2.9.4-commonMain-KTe1Gw.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module androidx.compose.runtime:runtime-saveable:1.9.3",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\androidx.compose.runtime-runtime-saveable-1.9.3-commonMain-0zF0yA.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module de.jensklingenberg.ktorfit:ktorfit-annotations:2.6.4",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\de.jensklingenberg.ktorfit-ktorfit-annotations-2.6.4-commonMain-KknHGA.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module androidx.savedstate:savedstate:1.3.3",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\androidx.savedstate-savedstate-1.3.3-commonMain-NwmUsg.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module androidx.savedstate:savedstate-compose:1.3.3",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\androidx.savedstate-savedstate-compose-1.3.3-commonMain-9pLK_g.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module io.ktor:ktor-utils:3.3.1",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\io.ktor-ktor-utils-3.3.1-commonMain-mQfAQw.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module io.ktor:ktor-io:3.3.1",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\io.ktor-ktor-io-3.3.1-jvmAndPosixMain-8bYe5g.klib",
+    "sourceSetName": "jvmAndPosixMain"
+  },
+  {
+    "moduleId": "module io.ktor:ktor-io:3.3.1",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\io.ktor-ktor-io-3.3.1-commonMain-8bYe5g.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module io.ktor:ktor-websockets:3.3.1",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\io.ktor-ktor-websockets-3.3.1-commonMain-6ceVqA.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.kotlinx:kotlinx-io-core:0.8.0",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\org.jetbrains.kotlinx-kotlinx-io-core-0.8.0-commonMain-xiPa1w.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module com.squareup.okio:okio:3.10.2",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\com.squareup.okio-okio-3.10.2-systemFileSystemMain-S9mvvg.klib",
+    "sourceSetName": "systemFileSystemMain"
+  },
+  {
+    "moduleId": "module com.squareup.okio:okio:3.10.2",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\com.squareup.okio-okio-3.10.2-zlibMain-S9mvvg.klib",
+    "sourceSetName": "zlibMain"
+  },
+  {
+    "moduleId": "module com.squareup.okio:okio:3.10.2",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\com.squareup.okio-okio-3.10.2-commonMain-S9mvvg.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.kotlinx:kotlinx-io-bytestring:0.8.0",
+    "file": "C:\\Users\\acele\\Desktop\\RecipeApp\\RecipeApp\\composeApp\\build\\kotlinTransformedMetadataLibraries\\commonMain\\org.jetbrains.kotlinx-kotlinx-io-bytestring-0.8.0-commonMain-VZ6v5A.klib",
+    "sourceSetName": "commonMain"
+  }
+]
